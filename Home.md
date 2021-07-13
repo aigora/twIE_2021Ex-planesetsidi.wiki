@@ -17,11 +17,10 @@ En el siguiente ejemplo se escogió Ingeniería eléctrica y se muestra la tabla
 ![](https://github.com/aigora/twIE_2021Ex-planesetsidi/blob/master/Images/3.png)
 En el caso de escoger la opción 2, como en la opción 1,el usuario deberá escoger primeramente la carrera y a contuación el curso de la carrera y se le mostrarán en pantalla las asignaturas de ese curos específico.
 ![](https://github.com/aigora/twIE_2021Ex-planesetsidi/blob/master/Images/4.png)
-
-
-
-
-
+En el caso de escoger la opción 3, se le pedirá al usuario que ingrese el nombre de una asignatura de la cual desea saber informacion.
+![](https://github.com/aigora/twIE_2021Ex-planesetsidi/blob/master/Images/Captura%203.png)
+En el caso de escoger la opcion 4, el usuario deberá ingresar el nombre de dos de las asignaturas que desea comparar.
+![](https://github.com/aigora/twIE_2021Ex-planesetsidi/blob/master/Images/Captura%204.png)
 
 Si escogemos la opción 0, se sale del programa.
 
